@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pang Tuner · ギター・ウクレレ・琵琶チューナー</title>
+  <meta name="description" content="ギター、ウクレレ、中国琵琶に対応したチューナーと内蔵メトロノーム。弦の自動検出、リアルタイム音程表示、カスタムチューニング。音声はデバイス内でのみ解析されます。">
+  <link rel="canonical" href="https://realsidney.github.io/pipa/ja/index.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://realsidney.github.io/pipa/">
+  <link rel="alternate" hreflang="zh-TW" href="https://realsidney.github.io/pipa/zh-TW/index.html">
+  <link rel="alternate" hreflang="en" href="https://realsidney.github.io/pipa/en/index.html">
+  <link rel="alternate" hreflang="ja" href="https://realsidney.github.io/pipa/ja/index.html">
+  <link rel="alternate" hreflang="x-default" href="https://realsidney.github.io/pipa/">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png?v=20261208">
+  <link rel="apple-touch-icon" href="../assets/app-icon.png?v=20261208">
+  <link rel="stylesheet" href="../assets/site.css?v=20261208">
+</head>
+<body>
+  <a class="skip" href="#main">メインコンテンツへ移動</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./">
+        <img src="../assets/app-icon.png?v=20261208" width="34" height="34" alt="Pang Tuner アプリアイコン">
+        <span>Pang Tuner</span>
+      </a>
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="./" aria-current="page">概要</a>
+        <a href="support.html">サポート</a>
+        <a href="privacy.html">プライバシー</a>
+      </nav>
+      <nav class="language-nav" aria-label="言語">
+        <a lang="zh-CN" hreflang="zh-CN" href="../">简体</a>
+        <a lang="zh-TW" hreflang="zh-TW" href="../zh-TW/index.html">繁體</a>
+        <a lang="en" hreflang="en" href="../en/index.html">EN</a>
+        <span aria-current="true">日本語</span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <section class="hero">
+        <p class="eyebrow hero-pill">ギター · ウクレレ · 中国琵琶</p>
+        <h1>音程を聴き取り、<br>心地よく合わせる。</h1>
+        <p class="lead">弦の自動検出、リアルタイム音程表示、内蔵メトロノームをひとつに。iPhone・iPad対応。</p>
+        <div class="actions">
+          <a class="button primary" href="https://apps.apple.com/app/id6810470601">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M15.1 10.6c0-2 1.6-3 1.7-3.1-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.4 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2 1 0 1.4-.6 2.6-.6 1.2 0 1.5.6 2.6.6 1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3ZM13.1 4.4c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.9-.5 2.5-1.2Z"/></svg>
+            <span>App Storeでダウンロード</span>
+          </a>
+          <a class="button" href="support.html">使い方を見る</a>
+        </div>
+        <p class="hero-meta">無料ダウンロード · iOS / iPadOS 26.0以降対応</p>
+
+        <div class="hero-stage" aria-label="アプリ画面プレビュー">
+          <div class="device-trio">
+            <figure class="device device-side">
+              <div class="device-screen">
+                <img src="../assets/screens/ja/guitar-tuning.jpg" width="640" height="1391" alt="ギターのチューニング中画面">
+              </div>
+            </figure>
+            <figure class="device device-main">
+              <div class="device-screen">
+                <img src="../assets/screens/ja/guitar-intune.jpg" width="640" height="1391" alt="ギター1弦 E4 が合った画面">
+              </div>
+            </figure>
+            <figure class="device device-side">
+              <div class="device-screen">
+                <img src="../assets/screens/ja/metronome.jpg" width="640" height="1391" alt="内蔵メトロノーム画面">
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="instruments" aria-labelledby="instruments-heading">
+        <div class="section-header">
+          <p class="eyebrow">3つの楽器に対応</p>
+          <h2 id="instruments-heading">ヘッド形状そのままに、直感的に。</h2>
+          <p>楽器ごとに設定を記憶。切り替えるだけで前回のチューニングに戻ります。</p>
+        </div>
+
+        <div class="instrument-showcase">
+          <input class="segment-input" type="radio" name="instrument" id="inst-guitar" checked>
+          <input class="segment-input" type="radio" name="instrument" id="inst-ukulele">
+          <input class="segment-input" type="radio" name="instrument" id="inst-pipa">
+
+          <div class="segment-bar" role="group" aria-label="楽器プレビューを切り替え">
+            <div class="segment-track">
+              <label class="segment-label" for="inst-guitar">ギター</label>
+              <label class="segment-label" for="inst-ukulele">ウクレレ</label>
+              <label class="segment-label" for="inst-pipa">中国琵琶</label>
+            </div>
+          </div>
+
+          <div class="instrument-panels">
+            <article class="instrument-panel panel-guitar">
+              <div class="panel-visual">
+                <div class="device">
+                  <div class="device-screen">
+                    <img src="../assets/screens/ja/guitar-tuning.jpg" width="640" height="1391" loading="lazy" alt="6弦ギターのチューナー画面">
+                  </div>
+                </div>
+              </div>
+              <div class="panel-copy">
+                <div class="panel-title-row">
+                  <h3>ギター</h3>
+                  <span class="string-count">6弦</span>
+                </div>
+                <p>はじいた弦を自動で認識し、ペグ位置をわかりやすく表示。左利きモードにも対応しています。</p>
+                <div class="mode-pills">
+                  <span class="pill">標準</span>
+                  <span class="pill">Drop D</span>
+                  <span class="pill">半音下げ</span>
+                  <span class="pill">カスタム</span>
+                </div>
+                <div class="notes-strip cols-6" aria-label="ギター標準チューニング、A4は440Hz">
+                  <div class="note-tile"><em>第6弦</em><strong>E2</strong><span>82.41 Hz</span></div>
+                  <div class="note-tile"><em>第5弦</em><strong>A2</strong><span>110.00 Hz</span></div>
+                  <div class="note-tile"><em>第4弦</em><strong>D3</strong><span>146.83 Hz</span></div>
+                  <div class="note-tile"><em>第3弦</em><strong>G3</strong><span>196.00 Hz</span></div>
+                  <div class="note-tile"><em>第2弦</em><strong>B3</strong><span>246.94 Hz</span></div>
+                  <div class="note-tile"><em>第1弦</em><strong>E4</strong><span>329.63 Hz</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="instrument-panel panel-ukulele">
+              <div class="panel-visual">
+                <div class="device">
+                  <div class="device-screen has-island">
+                    <img src="../assets/screens/ja/ukulele.jpg" width="640" height="1387" loading="lazy" alt="4弦ウクレレのチューナー画面">
+                  </div>
+                </div>
+              </div>
+              <div class="panel-copy">
+                <div class="panel-title-row">
+                  <h3>ウクレレ</h3>
+                  <span class="string-count">4弦</span>
+                </div>
+                <p>High G・Low G・カスタムチューニングと左利きモードに対応します。</p>
+                <div class="mode-pills">
+                  <span class="pill">標準 High G</span>
+                  <span class="pill">Low G</span>
+                  <span class="pill">カスタム</span>
+                </div>
+                <div class="notes-strip cols-4" aria-label="ウクレレ標準High Gチューニング、A4は440Hz">
+                  <div class="note-tile"><em>第4弦</em><strong>G4</strong><span>392.00 Hz</span></div>
+                  <div class="note-tile"><em>第3弦</em><strong>C4</strong><span>261.63 Hz</span></div>
+                  <div class="note-tile"><em>第2弦</em><strong>E4</strong><span>329.63 Hz</span></div>
+                  <div class="note-tile"><em>第1弦</em><strong>A4</strong><span>440.00 Hz</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="instrument-panel panel-pipa">
+              <div class="panel-visual">
+                <div class="device">
+                  <div class="device-screen has-island">
+                    <img src="../assets/screens/ja/pipa.jpg" width="640" height="1387" loading="lazy" alt="4弦中国琵琶のチューナー画面">
+                  </div>
+                </div>
+              </div>
+              <div class="panel-copy">
+                <div class="panel-title-row">
+                  <h3>中国琵琶</h3>
+                  <span class="string-count">4弦</span>
+                </div>
+                <p>4つの糸巻きを配したヘッド表示とクラシック表示を切り替え可能。第1〜4弦を正確に検出します。</p>
+                <div class="mode-pills">
+                  <span class="pill">標準</span>
+                  <span class="pill">ヘッド表示</span>
+                  <span class="pill">クラシック表示</span>
+                  <span class="pill">カスタム</span>
+                </div>
+                <div class="notes-strip cols-4" aria-label="中国琵琶の標準チューニング、A4は440Hz">
+                  <div class="note-tile"><em>第1弦</em><strong>A3</strong><span>220.00 Hz</span></div>
+                  <div class="note-tile"><em>第2弦</em><strong>E3</strong><span>164.81 Hz</span></div>
+                  <div class="note-tile"><em>第3弦</em><strong>D3</strong><span>146.83 Hz</span></div>
+                  <div class="note-tile"><em>第4弦</em><strong>A2</strong><span>110.00 Hz</span></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features" aria-labelledby="features-heading">
+        <div class="section-header">
+          <p class="eyebrow">チューニングと練習</p>
+          <h2 id="features-heading">静かに正確、毎日使いやすい。</h2>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card span-7">
+            <div>
+              <p class="bento-kicker">リアルタイム音程</p>
+              <h3>針が中央に合えば、完了。</h3>
+              <p>音名・周波数・セント単位のずれをリアルタイム表示。自動検出と手動選択を切り替えられ、合致時の確認音も選べます。</p>
+            </div>
+
+            <div class="gauge-preview" aria-hidden="true">
+              <div class="gauge-readout">
+                <span class="gauge-note">E4</span>
+                <span class="gauge-status">✓ 329.63 Hz · 0.0¢</span>
+              </div>
+              <svg class="gauge-svg" viewBox="0 0 420 68" fill="none">
+                <rect x="200" y="6" width="20" height="40" rx="10" fill="#E0F2E4"/>
+                <g stroke="#8E8E93" stroke-linecap="round" stroke-width="1.6">
+                  <line x1="20" y1="12" x2="20" y2="40" stroke="#6E6E73" stroke-width="2"/>
+                  <line x1="39" y1="18" x2="39" y2="34"/>
+                  <line x1="58" y1="18" x2="58" y2="34"/>
+                  <line x1="77" y1="18" x2="77" y2="34"/>
+                  <line x1="96" y1="18" x2="96" y2="34"/>
+                  <line x1="115" y1="12" x2="115" y2="40" stroke="#6E6E73" stroke-width="2"/>
+                  <line x1="134" y1="18" x2="134" y2="34"/>
+                  <line x1="153" y1="18" x2="153" y2="34"/>
+                  <line x1="172" y1="18" x2="172" y2="34"/>
+                  <line x1="191" y1="18" x2="191" y2="34"/>
+                  <line x1="229" y1="18" x2="229" y2="34"/>
+                  <line x1="248" y1="18" x2="248" y2="34"/>
+                  <line x1="267" y1="18" x2="267" y2="34"/>
+                  <line x1="286" y1="18" x2="286" y2="34"/>
+                  <line x1="305" y1="12" x2="305" y2="40" stroke="#6E6E73" stroke-width="2"/>
+                  <line x1="324" y1="18" x2="324" y2="34"/>
+                  <line x1="343" y1="18" x2="343" y2="34"/>
+                  <line x1="362" y1="18" x2="362" y2="34"/>
+                  <line x1="381" y1="18" x2="381" y2="34"/>
+                  <line x1="400" y1="12" x2="400" y2="40" stroke="#6E6E73" stroke-width="2"/>
+                </g>
+                <line x1="210" y1="10" x2="210" y2="44" stroke="#187A38" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="210" cy="10" r="4.5" fill="#187A38"/>
+                <g fill="#75857F" font-family="ui-monospace, SF Mono, Menlo, monospace" font-size="11" text-anchor="middle">
+                  <text x="20" y="61">-100</text>
+                  <text x="115" y="61">-50</text>
+                  <text x="210" y="61" fill="#187A38" font-weight="600">0</text>
+                  <text x="305" y="61">+50</text>
+                  <text x="400" y="61">+100</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="spec-row">
+              <div class="spec-item">
+                <strong>415–466 Hz</strong>
+                <span>A4基準周波数</span>
+              </div>
+              <div class="spec-item">
+                <strong>±1 – ±10¢</strong>
+                <span>許容誤差</span>
+              </div>
+              <div class="spec-item">
+                <strong>C2 – B5</strong>
+                <span>カスタム音域</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card tint span-5 bento-peek-bottom">
+            <div>
+              <p class="bento-kicker">カスタマイズ</p>
+              <h3>自分のスタイルに合わせて。</h3>
+              <p>左利きモード、確認音、許容誤差をすっきりとしたiOS標準UIで素早く調整。</p>
+            </div>
+            <div class="peek-frame">
+              <img src="../assets/screens/ja/settings.jpg" width="640" height="1391" loading="lazy" alt="Pang Tuner の設定画面">
+            </div>
+          </article>
+
+          <article class="bento-card warm span-5">
+            <div>
+              <p class="bento-kicker">基準音再生</p>
+              <h3>弦をタップして、耳でも合わせる。</h3>
+              <p>各弦の目標音を再生でき、周囲が騒がしい場所でも落ち着いて調弦できます。</p>
+            </div>
+            <div class="tone-visual" aria-hidden="true">
+              <svg viewBox="0 0 320 92" fill="none">
+                <path d="M12 46 C 36 46, 44 18, 68 18 C 92 18, 100 74, 124 74 C 148 74, 156 12, 180 12 C 204 12, 212 80, 236 80 C 260 80, 268 34, 292 46 L 308 46" stroke="#A67848" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M12 46 C 40 46, 48 30, 74 30 C 100 30, 108 62, 134 62 C 160 62, 168 24, 194 24 C 220 24, 228 68, 254 68 C 280 68, 286 46, 308 46" stroke="#3A6351" stroke-width="2" stroke-opacity="0.55" stroke-linecap="round"/>
+                <circle cx="180" cy="12" r="4.5" fill="#3A6351"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="bento-card span-7 bento-split">
+            <div class="bento-split-copy">
+              <p class="bento-kicker">メトロノーム</p>
+              <h3>調弦したら、そのまま練習へ。</h3>
+              <p>マイク許可不要で動作する高精度リズムエンジン。1拍目のアクセント、拍の分割、テンポトレーニングに対応。</p>
+              <div class="mode-pills">
+                <span class="pill">30–240 BPM</span>
+                <span class="pill">タップテンポ</span>
+                <span class="pill">11種類の拍子</span>
+                <span class="pill">テンポトレーニング</span>
+              </div>
+            </div>
+            <div class="bento-split-visual">
+              <img src="../assets/screens/ja/metronome.jpg" width="640" height="1391" loading="lazy" alt="内蔵メトロノーム画面">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="privacy-band" aria-labelledby="privacy-heading">
+        <div class="privacy-top">
+          <div>
+            <p class="eyebrow">プライバシーと料金</p>
+            <h2 id="privacy-heading">音声はデバイスの中だけで解析。</h2>
+          </div>
+          <a class="text-link" href="privacy.html">プライバシーポリシーを読む</a>
+        </div>
+        <div class="privacy-grid">
+          <div class="privacy-item">
+            <h3>オンデバイス解析</h3>
+            <p>マイク音声はデバイス内でリアルタイムに処理され、録音・保存・アップロードは行いません。</p>
+          </div>
+          <div class="privacy-item">
+            <h3>登録・サインイン不要</h3>
+            <p>開いてすぐ使えます。アカウント作成や個人情報の入力は不要で、設定は端末内に保存されます。</p>
+          </div>
+          <div class="privacy-item">
+            <h3>無料で利用、買い切りで広告削除</h3>
+            <p>すべての基本機能を無料で提供。バナー広告は1回の買い切り購入で永久に削除できます。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-cta" aria-labelledby="download-heading">
+        <img class="closing-icon" src="../assets/app-icon.png?v=20261208" width="76" height="76" alt="Pang Tuner アプリアイコン">
+        <h2 id="download-heading">毎日の練習を、確かな音程から。</h2>
+        <p>iPhone・iPad対応 · iOS / iPadOS 26.0以降</p>
+        <div class="actions">
+          <a class="button primary" href="https://apps.apple.com/app/id6810470601">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M15.1 10.6c0-2 1.6-3 1.7-3.1-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.4 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2 1 0 1.4-.6 2.6-.6 1.2 0 1.5.6 2.6.6 1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3ZM13.1 4.4c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.9-.5 2.5-1.2Z"/></svg>
+            <span>App Storeでダウンロード</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Sidney · Pang Tuner</span>
+      <div class="footer-links">
+        <a href="support.html">サポート</a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

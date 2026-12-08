@@ -3,49 +3,352 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Xiaopang Tuner · Guitar, Pipa &amp; Ukulele</title>
-  <meta name="description" content="Tune guitar, pipa and ukulele with automatic string detection, live pitch feedback, custom tunings, reference tones and a metronome. For iPhone and iPad.">
+  <title>Pang Tuner · Guitar, Ukulele &amp; Pipa Tuner</title>
+  <meta name="description" content="Tune guitar, ukulele and pipa with automatic string detection, live pitch feedback, custom tunings and a built-in metronome. On-device audio analysis for iPhone and iPad.">
   <link rel="canonical" href="https://realsidney.github.io/pipa/en/index.html">
   <link rel="alternate" hreflang="zh-CN" href="https://realsidney.github.io/pipa/">
   <link rel="alternate" hreflang="zh-TW" href="https://realsidney.github.io/pipa/zh-TW/index.html">
   <link rel="alternate" hreflang="en" href="https://realsidney.github.io/pipa/en/index.html">
+  <link rel="alternate" hreflang="ja" href="https://realsidney.github.io/pipa/ja/index.html">
   <link rel="alternate" hreflang="x-default" href="https://realsidney.github.io/pipa/">
-  <link rel="icon" type="image/png" sizes="1024x1024" href="../assets/favicon-cats-20261023.png">
-  <link rel="apple-touch-icon" href="../assets/favicon-cats-20261023.png">
-  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon.png?v=20261208">
+  <link rel="apple-touch-icon" href="../assets/app-icon.png?v=20261208">
+  <link rel="stylesheet" href="../assets/site.css?v=20261208">
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
-  <header>
-    <a class="brand" href="./"><img src="../assets/app-icon.png?v=20261023" width="44" height="44" alt="App icon">Xiaopang Tuner</a>
-    <nav aria-label="Main navigation"><a href="./" aria-current="page">Overview</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
-    <nav class="language-nav" aria-label="Language"><a lang="zh-CN" hreflang="zh-CN" href="../">简体</a><a lang="zh-TW" hreflang="zh-TW" href="../zh-TW/index.html">繁體</a><span aria-current="true">English</span></nav>
-  </header>
-  <main id="main">
-    <section class="hero">
-      <div>
-        <p class="eyebrow">Guitar · Pipa · Ukulele</p>
-        <h1>Hear the pitch.<br>Find the note.</h1>
-        <p class="lead">Xiaopang Tuner helps you tune guitar, pipa and ukulele. It detects strings automatically and shows live pitch and deviation. Play reference tones and use the built-in metronome to get ready for practice.</p>
-        <p class="meta">For iPhone and iPad · iOS/iPadOS 26.0 or later</p>
-        <div class="actions"><a class="button primary" href="support.html">Get help</a><a class="button" href="privacy.html">Learn about privacy</a></div>
-      </div>
-      <div class="app-art"><img src="../assets/app-icon.png?v=20261023" width="240" height="240" alt="Xiaopang Tuner app icon"></div>
-    </section>
-    <div class="notes" aria-label="Standard guitar tuning at A4 equals 440 Hz">
-      <div class="note"><strong>E4</strong><span>String 1 · 329.63 Hz</span></div>
-      <div class="note"><strong>B3</strong><span>String 2 · 246.94 Hz</span></div>
-      <div class="note"><strong>G3</strong><span>String 3 · 196 Hz</span></div>
-      <div class="note"><strong>D3</strong><span>String 4 · 146.83 Hz</span></div>
-      <div class="note"><strong>A2</strong><span>String 5 · 110 Hz</span></div>
-      <div class="note"><strong>E2</strong><span>String 6 · 82.41 Hz</span></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./">
+        <img src="../assets/app-icon.png?v=20261208" width="34" height="34" alt="Pang Tuner app icon">
+        <span>Pang Tuner</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="./" aria-current="page">Overview</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <nav class="language-nav" aria-label="Language">
+        <a lang="zh-CN" hreflang="zh-CN" href="../">简体</a>
+        <a lang="zh-TW" hreflang="zh-TW" href="../zh-TW/index.html">繁體</a>
+        <span aria-current="true">EN</span>
+        <a lang="ja" hreflang="ja" href="../ja/index.html">日本語</a>
+      </nav>
     </div>
-    <section class="grid" aria-label="Key features">
-      <div><h2>Pluck and listen</h2><p>Allow microphone access to start tuning. Let the app detect the string or select it yourself. The needle points left when the pitch is flat and right when it is sharp.</p></div>
-      <div><h2>Tune your way</h2><p>Choose standard, Drop D, half-step down or custom guitar tunings; standard or custom pipa tunings; and high G, low G or custom ukulele tunings. Adjust the A4 reference frequency and tuning tolerance. Play a reference tone for each string.</p></div>
-      <div><h2>Audio stays on your device</h2><p>Live pitch analysis happens on your device. Microphone audio is not recorded, stored or uploaded. The app includes ads and an optional annual ad-removal subscription.</p></div>
-    </section>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <section class="hero">
+        <p class="eyebrow hero-pill">Guitar · Ukulele · Pipa</p>
+        <h1>Hear the pitch.<br>Find the note.</h1>
+        <p class="lead">Automatic string detection, live pitch feedback and a built-in metronome. Crafted for iPhone and iPad.</p>
+        <div class="actions">
+          <a class="button primary" href="https://apps.apple.com/app/id6810470601">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M15.1 10.6c0-2 1.6-3 1.7-3.1-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.4 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2 1 0 1.4-.6 2.6-.6 1.2 0 1.5.6 2.6.6 1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3ZM13.1 4.4c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.9-.5 2.5-1.2Z"/></svg>
+            <span>Download on the App Store</span>
+          </a>
+          <a class="button" href="support.html">Get help</a>
+        </div>
+        <p class="hero-meta">Free download · Requires iOS / iPadOS 26.0 or later</p>
+
+        <div class="hero-stage" aria-label="App interface previews">
+          <div class="device-trio">
+            <figure class="device device-side">
+              <div class="device-screen">
+                <img src="../assets/screens/en/guitar-tuning.jpg" width="640" height="1391" alt="Guitar tuner screen showing D3 slightly flat with live needle">
+              </div>
+            </figure>
+            <figure class="device device-main">
+              <div class="device-screen">
+                <img src="../assets/screens/en/guitar-intune.jpg" width="640" height="1391" alt="Guitar first string E4 in tune with green indicator">
+              </div>
+            </figure>
+            <figure class="device device-side">
+              <div class="device-screen">
+                <img src="../assets/screens/en/metronome.jpg" width="640" height="1391" alt="Built-in metronome screen at 100 BPM with tap tempo">
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="instruments" aria-labelledby="instruments-heading">
+        <div class="section-header">
+          <p class="eyebrow">Three Instruments</p>
+          <h2 id="instruments-heading">Built for every headstock.</h2>
+          <p>Separate tuning preferences saved per instrument, ready the moment you switch.</p>
+        </div>
+
+        <div class="instrument-showcase">
+          <input class="segment-input" type="radio" name="instrument" id="inst-guitar" checked>
+          <input class="segment-input" type="radio" name="instrument" id="inst-ukulele">
+          <input class="segment-input" type="radio" name="instrument" id="inst-pipa">
+
+          <div class="segment-bar" role="group" aria-label="Choose instrument preview">
+            <div class="segment-track">
+              <label class="segment-label" for="inst-guitar">Guitar</label>
+              <label class="segment-label" for="inst-ukulele">Ukulele</label>
+              <label class="segment-label" for="inst-pipa">Pipa</label>
+            </div>
+          </div>
+
+          <div class="instrument-panels">
+            <article class="instrument-panel panel-guitar">
+              <div class="panel-visual">
+                <div class="device">
+                  <div class="device-screen">
+                    <img src="../assets/screens/en/guitar-tuning.jpg" width="640" height="1391" loading="lazy" alt="Six-string guitar tuner screen">
+                  </div>
+                </div>
+              </div>
+              <div class="panel-copy">
+                <div class="panel-title-row">
+                  <h3>Guitar</h3>
+                  <span class="string-count">6 Strings</span>
+                </div>
+                <p>Clear headstock layout highlights the active peg automatically, with optional left-handed mirroring.</p>
+                <div class="mode-pills">
+                  <span class="pill">Standard</span>
+                  <span class="pill">Drop D</span>
+                  <span class="pill">Half-Step Down</span>
+                  <span class="pill">Custom</span>
+                </div>
+                <div class="notes-strip cols-6" aria-label="Standard guitar tuning at A4 equals 440 Hz">
+                  <div class="note-tile"><em>String 6</em><strong>E2</strong><span>82.41 Hz</span></div>
+                  <div class="note-tile"><em>String 5</em><strong>A2</strong><span>110.00 Hz</span></div>
+                  <div class="note-tile"><em>String 4</em><strong>D3</strong><span>146.83 Hz</span></div>
+                  <div class="note-tile"><em>String 3</em><strong>G3</strong><span>196.00 Hz</span></div>
+                  <div class="note-tile"><em>String 2</em><strong>B3</strong><span>246.94 Hz</span></div>
+                  <div class="note-tile"><em>String 1</em><strong>E4</strong><span>329.63 Hz</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="instrument-panel panel-ukulele">
+              <div class="panel-visual">
+                <div class="device">
+                  <div class="device-screen">
+                    <img src="../assets/screens/en/ukulele.jpg" width="640" height="1387" loading="lazy" alt="Four-string ukulele tuner screen">
+                  </div>
+                </div>
+              </div>
+              <div class="panel-copy">
+                <div class="panel-title-row">
+                  <h3>Ukulele</h3>
+                  <span class="string-count">4 Strings</span>
+                </div>
+                <p>Supports High G, Low G and custom per-string notes, plus left-handed layout.</p>
+                <div class="mode-pills">
+                  <span class="pill">Standard High G</span>
+                  <span class="pill">Low G</span>
+                  <span class="pill">Custom</span>
+                </div>
+                <div class="notes-strip cols-4" aria-label="Standard High G ukulele tuning at A4 equals 440 Hz">
+                  <div class="note-tile"><em>String 4</em><strong>G4</strong><span>392.00 Hz</span></div>
+                  <div class="note-tile"><em>String 3</em><strong>C4</strong><span>261.63 Hz</span></div>
+                  <div class="note-tile"><em>String 2</em><strong>E4</strong><span>329.63 Hz</span></div>
+                  <div class="note-tile"><em>String 1</em><strong>A4</strong><span>440.00 Hz</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="instrument-panel panel-pipa">
+              <div class="panel-visual">
+                <div class="device">
+                  <div class="device-screen">
+                    <img src="../assets/screens/en/pipa.jpg" width="640" height="1387" loading="lazy" alt="Four-string pipa headstock tuner screen">
+                  </div>
+                </div>
+              </div>
+              <div class="panel-copy">
+                <div class="panel-title-row">
+                  <h3>Pipa</h3>
+                  <span class="string-count">4 Strings</span>
+                </div>
+                <p>Purpose-built four-peg headstock and classic layouts tailored to Chinese pipa tuning.</p>
+                <div class="mode-pills">
+                  <span class="pill">Standard</span>
+                  <span class="pill">Headstock View</span>
+                  <span class="pill">Classic View</span>
+                  <span class="pill">Custom</span>
+                </div>
+                <div class="notes-strip cols-4" aria-label="Standard pipa tuning at A4 equals 440 Hz">
+                  <div class="note-tile"><em>String 1</em><strong>A3</strong><span>220.00 Hz</span></div>
+                  <div class="note-tile"><em>String 2</em><strong>E3</strong><span>164.81 Hz</span></div>
+                  <div class="note-tile"><em>String 3</em><strong>D3</strong><span>146.83 Hz</span></div>
+                  <div class="note-tile"><em>String 4</em><strong>A2</strong><span>110.00 Hz</span></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features" aria-labelledby="features-heading">
+        <div class="section-header">
+          <p class="eyebrow">Tuning &amp; Practice</p>
+          <h2 id="features-heading">Quietly precise. Effortlessly native.</h2>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card span-7">
+            <div>
+              <p class="bento-kicker">Live Pitch</p>
+              <h3>Center the needle. Hear the chime.</h3>
+              <p>Real-time note, frequency and cent readout with automatic or manual string selection and optional in-tune chime.</p>
+            </div>
+
+            <div class="gauge-preview" aria-hidden="true">
+              <div class="gauge-readout">
+                <span class="gauge-note">E4</span>
+                <span class="gauge-status">✓ 329.63 Hz · 0.0¢</span>
+              </div>
+              <svg class="gauge-svg" viewBox="0 0 420 68" fill="none">
+                <rect x="200" y="6" width="20" height="40" rx="10" fill="#E0F2E4"/>
+                <g stroke="#8E8E93" stroke-linecap="round" stroke-width="1.6">
+                  <line x1="20" y1="12" x2="20" y2="40" stroke="#6E6E73" stroke-width="2"/>
+                  <line x1="39" y1="18" x2="39" y2="34"/>
+                  <line x1="58" y1="18" x2="58" y2="34"/>
+                  <line x1="77" y1="18" x2="77" y2="34"/>
+                  <line x1="96" y1="18" x2="96" y2="34"/>
+                  <line x1="115" y1="12" x2="115" y2="40" stroke="#6E6E73" stroke-width="2"/>
+                  <line x1="134" y1="18" x2="134" y2="34"/>
+                  <line x1="153" y1="18" x2="153" y2="34"/>
+                  <line x1="172" y1="18" x2="172" y2="34"/>
+                  <line x1="191" y1="18" x2="191" y2="34"/>
+                  <line x1="229" y1="18" x2="229" y2="34"/>
+                  <line x1="248" y1="18" x2="248" y2="34"/>
+                  <line x1="267" y1="18" x2="267" y2="34"/>
+                  <line x1="286" y1="18" x2="286" y2="34"/>
+                  <line x1="305" y1="12" x2="305" y2="40" stroke="#6E6E73" stroke-width="2"/>
+                  <line x1="324" y1="18" x2="324" y2="34"/>
+                  <line x1="343" y1="18" x2="343" y2="34"/>
+                  <line x1="362" y1="18" x2="362" y2="34"/>
+                  <line x1="381" y1="18" x2="381" y2="34"/>
+                  <line x1="400" y1="12" x2="400" y2="40" stroke="#6E6E73" stroke-width="2"/>
+                </g>
+                <line x1="210" y1="10" x2="210" y2="44" stroke="#187A38" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="210" cy="10" r="4.5" fill="#187A38"/>
+                <g fill="#75857F" font-family="ui-monospace, SF Mono, Menlo, monospace" font-size="11" text-anchor="middle">
+                  <text x="20" y="61">-100</text>
+                  <text x="115" y="61">-50</text>
+                  <text x="210" y="61" fill="#187A38" font-weight="600">0</text>
+                  <text x="305" y="61">+50</text>
+                  <text x="400" y="61">+100</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="spec-row">
+              <div class="spec-item">
+                <strong>415–466 Hz</strong>
+                <span>A4 reference pitch</span>
+              </div>
+              <div class="spec-item">
+                <strong>±1 – ±10¢</strong>
+                <span>Tuning tolerance</span>
+              </div>
+              <div class="spec-item">
+                <strong>C2 – B5</strong>
+                <span>Custom note range</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card tint span-5 bento-peek-bottom">
+            <div>
+              <p class="bento-kicker">Settings</p>
+              <h3>Tailored to your setup.</h3>
+              <p>Left-handed mode, sound feedback and fine tolerance controls in a clean native sheet.</p>
+            </div>
+            <div class="peek-frame">
+              <img src="../assets/screens/en/settings.jpg" width="640" height="1391" loading="lazy" alt="Pang Tuner settings screen">
+            </div>
+          </article>
+
+          <article class="bento-card warm span-5">
+            <div>
+              <p class="bento-kicker">Reference Tone</p>
+              <h3>Tap a string. Tune by ear.</h3>
+              <p>Play the target tone for any string when practicing in noisy rooms or training your ear.</p>
+            </div>
+            <div class="tone-visual" aria-hidden="true">
+              <svg viewBox="0 0 320 92" fill="none">
+                <path d="M12 46 C 36 46, 44 18, 68 18 C 92 18, 100 74, 124 74 C 148 74, 156 12, 180 12 C 204 12, 212 80, 236 80 C 260 80, 268 34, 292 46 L 308 46" stroke="#A67848" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M12 46 C 40 46, 48 30, 74 30 C 100 30, 108 62, 134 62 C 160 62, 168 24, 194 24 C 220 24, 228 68, 254 68 C 280 68, 286 46, 308 46" stroke="#3A6351" stroke-width="2" stroke-opacity="0.55" stroke-linecap="round"/>
+                <circle cx="180" cy="12" r="4.5" fill="#3A6351"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="bento-card span-7 bento-split">
+            <div class="bento-split-copy">
+              <p class="bento-kicker">Metronome</p>
+              <h3>In tune, straight into practice.</h3>
+              <p>Sample-accurate beat engine with accented downbeats, subdivisions and tempo ramp — no microphone access needed.</p>
+              <div class="mode-pills">
+                <span class="pill">30–240 BPM</span>
+                <span class="pill">Tap Tempo</span>
+                <span class="pill">11 Meters</span>
+                <span class="pill">Tempo Trainer</span>
+              </div>
+            </div>
+            <div class="bento-split-visual">
+              <img src="../assets/screens/en/metronome.jpg" width="640" height="1391" loading="lazy" alt="Built-in metronome screen">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="privacy-band" aria-labelledby="privacy-heading">
+        <div class="privacy-top">
+          <div>
+            <p class="eyebrow">Privacy &amp; Pricing</p>
+            <h2 id="privacy-heading">Audio stays on your device.</h2>
+          </div>
+          <a class="text-link" href="privacy.html">Read Privacy Policy</a>
+        </div>
+        <div class="privacy-grid">
+          <div class="privacy-item">
+            <h3>On-device analysis</h3>
+            <p>Microphone audio is analyzed live on your device. Never recorded, saved or uploaded.</p>
+          </div>
+          <div class="privacy-item">
+            <h3>No account required</h3>
+            <p>Open and start tuning immediately. No sign-in, no profile, preferences stay local.</p>
+          </div>
+          <div class="privacy-item">
+            <h3>Free, with one-time ad removal</h3>
+            <p>All tuning and metronome tools are free with banner ads, or remove ads permanently once.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-cta" aria-labelledby="download-heading">
+        <img class="closing-icon" src="../assets/app-icon.png?v=20261208" width="76" height="76" alt="Pang Tuner app icon">
+        <h2 id="download-heading">Start every session in tune.</h2>
+        <p>For iPhone and iPad · iOS / iPadOS 26.0 or later</p>
+        <div class="actions">
+          <a class="button primary" href="https://apps.apple.com/app/id6810470601">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M15.1 10.6c0-2 1.6-3 1.7-3.1-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.4 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2 1 0 1.4-.6 2.6-.6 1.2 0 1.5.6 2.6.6 1.1 0 1.8-1 2.4-2 .8-1.1 1.1-2.2 1.1-2.3 0 0-2.1-.8-2.1-3ZM13.1 4.4c.6-.7 1-1.7.9-2.7-.8 0-1.9.6-2.5 1.3-.5.6-1 1.6-.9 2.6.9.1 1.9-.5 2.5-1.2Z"/></svg>
+            <span>Download on the App Store</span>
+          </a>
+        </div>
+      </section>
+    </div>
   </main>
-  <footer><span>© 2026 Sidney · Xiaopang Tuner</span><div><a href="support.html">Contact &amp; support</a><a href="privacy.html">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></div></footer>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Sidney · Pang Tuner</span>
+      <div class="footer-links">
+        <a href="support.html">Contact &amp; support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
